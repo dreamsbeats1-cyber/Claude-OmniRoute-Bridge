@@ -1,0 +1,18 @@
+{
+  "name": "Envoyer à Claude",
+  "method": "POST",
+  "url": "https://webhook.site/1e272a7c-ee2a-492f-b4f3-608d6140f200",
+  "requestBody": {
+    "contentType": "application/json",
+    "raw": "{\n  \"source\": \"Claude Android\",\n  \"timestamp\": \"{{#date 'yyyy-MM-dd HH:mm:ss'}}\",\n  \"text\": \"{{input}}\"\n}"
+  },
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "advanced": {
+    "promptForInput": true,
+    "inputTitle": "Entrez le texte de Claude",
+    "inputVariable": "input"
+  },
+  "description": "Envoie une réponse Claude vers votre webhook OmniRoute"
+}
